@@ -194,61 +194,44 @@ export type SiteConfig = {
 }
 
 export const siteConfig: SiteConfig = {
-  name: 'Free For Charity',
-  tagline: 'Reduce Costs, Increase Impact',
+  name: 'The First Community Christian Pentecostal Church of God Inc',
+  tagline: 'Nonprofit Organization',
   mission:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
+    'A Pentecostal church in Orlando, Florida, serving its neighbors through worship, fellowship and a community food pantry.',
   // Empty = the footer's Donate / Volunteer links email contactEmail instead.
   donationUrl: '',
   volunteerUrl: '',
   description:
-    'Free For Charity connects students, professionals, and businesses with nonprofits to reduce costs and increase revenues—putting more resources back into their missions.',
+    'A Pentecostal church in Orlando, Florida, serving its neighbors through worship, fellowship and a community food pantry.',
   shortDescription:
-    'Connecting students, professionals, and businesses with nonprofits to reduce costs and increase revenues.',
+    'A Pentecostal church in Orlando, Florida, serving its neighbors through worship, fellowship and a community food pantry.',
   url: 'https://ffcworkingsite1.org',
-  twitterHandle: '@freeforcharity',
-  contactEmail: 'clarkemoyer@freeforcharity.org',
+  twitterHandle: '',
+  contactEmail: 'providencej9@gmail.com',
   keywords: [
     'nonprofit',
     'charity',
-    'volunteer',
     'donate',
-    'free hosting',
-    'domains',
-    'Microsoft 365',
+    'volunteer',
+    'The First Community Christian Pentecostal Church of God Inc',
   ],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
-  social: [
-    { label: 'Facebook', href: 'https://www.facebook.com/freeforcharity' },
-    { label: 'X (Twitter)', href: 'https://x.com/freeforcharity1' },
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/company/freeforcharity/' },
-    // Repo name uses underscores — the hyphenated variant 404s.
-    { label: 'GitHub', href: 'https://github.com/FreeForCharity/FFC-IN-Footer_Only_Template' },
-  ],
-  ein: '46-2471893',
-  phone: { display: '(520) 222-8104', tel: '5202228104' },
+  social: [],
+  ein: '20-8052097',
+  phone: { display: '4078608807', tel: '4078608807' },
   addresses: [
     {
       label: 'Main Address',
-      lines: ['4030 Wake Forrest Road', 'Suite 349 Raleigh North', 'Carolina 27609'],
-      mapUrl:
-        'https://www.google.com/maps/search/?api=1&query=4030+Wake+Forrest+Road+Suite+349+Raleigh+NC+27609',
-    },
-    {
-      label: 'PA Office Address',
-      lines: ['301 Science Park Road Suite', '119 State College PA 16803'],
-      mapUrl:
-        'https://www.google.com/maps/place/Free+For+Charity/@40.7768455,-77.8963305,17z/data=!3m1!4b1!4m6!3m5!1s0x89cea944b44a2e01:0x6fc2d6bf09e00a0f!8m2!3d40.7768415!4d-77.8937556!16s%2Fg%2F11vzvbl2d7?entry=ttu&g_ep=EgoyMDI1MTEyMy4xIKXMDSoASAFQAw%3D%3D',
+      lines: ['Orlando, FL'],
+      mapUrl: 'https://www.google.com/maps/search/?api=1&query=Orlando%2C%20FL',
     },
   ],
   taxStatusLabel: 'a US 501c3 Non Profit',
   guidestar: {
-    sealUrl: 'https://widgets.guidestar.org/prod/v1/pdp/transparency-seal/9326392/svg',
-    profileUrl:
-      'https://app.candid.org/profile/9326392/free-for-charity-46-2471893/?pkId=7232730a-03b5-467f-a82c-443dcd2122ed',
-    directProfileUrl:
-      'https://app.candid.org/profile/9326392/free-for-charity/?pkId=7232730a-03b5-467f-a82c-443dcd2122ed&isActive=true',
+    sealUrl: 'https://widgets.guidestar.org/prod/v1/pdp/transparency-seal/8862330/svg',
+    profileUrl: 'https://www.guidestar.org/profile/20-8052097',
+    directProfileUrl: 'https://app.candid.org/profile/8862330',
   },
   supportedBy: {
     name: 'Free For Charity',
@@ -258,6 +241,10 @@ export const siteConfig: SiteConfig = {
   // parentOrg is intentionally unset: this template is for standalone
   // charities by default. Set it only for a genuine "a project of"
   // fiscal-sponsorship relationship.
+
+  // Footer-standard fields still awaiting the charity; each renders a visible
+  // 'awaiting information' placeholder until it is filled in.
+  pending: ['donationUrl', 'volunteerUrl', 'social', 'team'],
 }
 
 function configuredBasePath(): string {

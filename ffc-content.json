@@ -1,0 +1,27 @@
+{
+  "domain": "communitychristianpentecostal.org",
+  "charityName": "The First Community Christian Pentecostal Church of God Inc",
+  "websiteSituation": "",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "Already with Free For Charity (eNom or Cloudflare)",
+  "requesterGitHubUsername": "clarkemoyer",
+  "technicalPocGitHubUsername": "",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "providencej9@gmail.com",
+    "phone": "4078608807",
+    "address": "Orlando, FL",
+    "ein": "20-8052097",
+    "irsStatus": "501(c)(3) (approved)",
+    "guideStarProfileUrl": "https://www.guidestar.org/profile/20-8052097",
+    "guideStarDirectProfileUrl": "https://app.candid.org/profile/8862330",
+    "socialLinks": [],
+    "mission": "A Pentecostal church in Orlando, Florida, serving its neighbors through worship, fellowship and a community food pantry.",
+    "donationUrl": "",
+    "volunteerUrl": ""
+  },
+  "leadership": [],
+  "generatedUtc": "2026-12-22T22:21:04.0833040Z",
+  "pendingFields": ["donationUrl", "volunteerUrl", "social", "team"],
+  "pendingRendered": true
+}
