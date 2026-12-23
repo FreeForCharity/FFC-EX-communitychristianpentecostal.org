@@ -21,7 +21,7 @@
 Contact: mailto:providencej9@gmail.com
 Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
-Canonical: https://ffcworkingsite1.org/FFC-IN-Footer_Only_Template/.well-known/security.txt
-Canonical: https://ffcworkingsite1.org/FFC-IN-Footer_Only_Template/security.txt
-Policy: https://ffcworkingsite1.org/FFC-IN-Footer_Only_Template/vulnerability-disclosure-policy
-Acknowledgments: https://ffcworkingsite1.org/FFC-IN-Footer_Only_Template/security-acknowledgements
+Canonical: https://communitychristianpentecostal.org/.well-known/security.txt
+Canonical: https://communitychristianpentecostal.org/security.txt
+Policy: https://communitychristianpentecostal.org/vulnerability-disclosure-policy
+Acknowledgments: https://communitychristianpentecostal.org/security-acknowledgements
