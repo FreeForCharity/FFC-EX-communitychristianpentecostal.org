@@ -205,7 +205,7 @@ export const siteConfig: SiteConfig = {
     'A Pentecostal church in Orlando, Florida, serving its neighbors through worship, fellowship and a community food pantry.',
   shortDescription:
     'A Pentecostal church in Orlando, Florida, serving its neighbors through worship, fellowship and a community food pantry.',
-  url: 'https://ffcworkingsite1.org',
+  url: 'https://communitychristianpentecostal.org',
   twitterHandle: '',
   contactEmail: 'providencej9@gmail.com',
   keywords: [
