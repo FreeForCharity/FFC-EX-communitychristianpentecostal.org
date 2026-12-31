@@ -1,25 +1,25 @@
 # Dependency refresh
 
-The dependency refresh pins Next.js to the patched floor ^16.4.1, which resolves
-16.4.2, and holds its lint/build tooling at 16.3.8. The skew is deliberate: the
-only Next-tied tooling here is eslint-config-next, which bundles
-@next/eslint-plugin-next and carries its own rule set, so nothing in the
-toolchain depends on matching the runtime version, and leaving it out holds the
-security bump to two files. The refresh uses Node 24 in the smoke workflow and
-preserves the seven-day release cooldown.
+The Next.js range in `package.json` starts at `^16.4.5`, and `pnpm-lock.yaml`
+resolves 16.4.5. This patch raises the security floor from 16.4.1. Next.js
+16.4.5 was published on 2026-11-03 and cleared the seven-day release cooldown
+on 2026-11-10. The cooldown in `pnpm-workspace.yaml` still applies to new
+resolutions.
+
+The smoke workflow uses Node 24. The lint tooling stays on `eslint-config-next`
+16.3.8 because it bundles its own `@next/eslint-plugin-next` rules and can be
+updated independently of the runtime.
+
 Patched transitive versions are constrained by pnpm overrides so a new resolution
 cannot reinstall vulnerable source-map-js, Sharp, YAML, URI, brace-expansion,
 HTTP middleware, or browser-download dependencies.
 
-The production audit has no known advisories. The full development audit still
-reports braces (deeply nested pattern denial of service) and sprintf-js (unbounded
-precision denial of service). Neither advisory has a published patched version.
-They are development-only dependencies of lint/test tools; do not pass untrusted
-patterns or format strings to those tools. These findings are not suppressed.
+Run `pnpm run audit:high` to check the production dependency gate and
+`pnpm audit` to include development dependencies. A passing production gate
+can still include moderate findings.
 
 ESLint stays on version 9 because the React and accessibility plugins declare
-support through that major. Next.js 16.4.3 is inside the release cooldown until
-2026-10-30, so ^16.4.1 is the highest patched floor that resolves today.
+support through that major.
 
 CI runs Jest with coverage, enforces the floors in jest.config.js, and retains
 the unit-coverage artifact. Browser tests verify the rendered static site;
